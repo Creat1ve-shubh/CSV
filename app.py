@@ -294,4 +294,16 @@ with verify_tab:
                 st.markdown("### Company-Level Logs")
                 render_company_log_table(logs_as_dicts(verification.company_logs))
 
-st.caption("Built for deterministic company-level exports with auditable validation logs.")
+st.markdown("---")
+st.markdown(
+    """
+<div style="text-align: center; font-size: 0.95rem; color: #35515a; padding-bottom: 0.5rem;">
+    Built &amp; maintained by
+    <a href="https://github.com/Creat1ve-shubh" target="_blank" style="color: #0f4c5c; font-weight: 700; text-decoration: none;">
+        Shubh Shrivastava
+    </a>
+    · CSE IoT 2023-27
+</div>
+""",
+    unsafe_allow_html=True,
+)

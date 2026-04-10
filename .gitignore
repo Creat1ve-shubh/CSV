@@ -1,3 +1,25 @@
-/.venv
-/Placement 2026 Final for Portal.xlsx
-/requested_companies_non_dell.tsv
+# Python environment
+.venv/
+venv/
+
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local input/output data files
+Placement 2026 Final for Portal.xlsx
+~$Placement 2026 Final for Portal.xlsx
+requested_companies_non_dell.tsv
+requested_companies_non_dell_output/
+requested_company_exports.zip
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Workspace/editor
+.vscode/
